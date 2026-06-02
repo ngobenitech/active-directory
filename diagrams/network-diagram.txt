@@ -1,0 +1,11 @@
+
+[ Windows 10 Client ]
+          |
+          |
+     Internal Network
+          |
+          |
+[ Windows Server DC ]
+    - DNS
+    - AD DS
+    - DHCP

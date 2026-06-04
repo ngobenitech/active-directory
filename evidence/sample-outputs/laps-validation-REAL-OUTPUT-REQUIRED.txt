@@ -1,0 +1,17 @@
+PASTE REAL OUTPUT HERE - DO NOT LEAVE TEMPLATE TEXT IN FINAL GITHUB SUBMISSION.
+
+Required command:
+Get-LapsADPassword -Identity PC01 -AsPlainText | Format-List
+
+Employer acceptance standard:
+- Actual computer name, for example PC01
+- Actual ExpirationTimestamp, for example 2026-07-03 09:30:00
+- No ellipses
+- No fake password value if publishing publicly; redact the plaintext password safely
+
+Safe public redaction example:
+Password              : <REDACTED - verified locally>
+ExpirationTimestamp   : 2026-07-03 09:30:00
+Source                : EncryptedPassword
+DecryptionStatus      : Success
+AuthorizedDecryptor   : CORP\GG-IT-LAPS-Readers

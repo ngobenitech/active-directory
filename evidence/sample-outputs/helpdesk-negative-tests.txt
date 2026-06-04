@@ -1,0 +1,13 @@
+Sample evidence template - replace with real lab output.
+
+Test: Helpdesk user attempts to add jsmith to Domain Admins
+Command: Add-ADGroupMember -Identity 'Domain Admins' -Members 'jsmith'
+Expected Result: Access is denied
+Actual Result: Access is denied
+Status: PASS
+
+Test: Helpdesk user attempts to delete Servers OU
+Command: Remove-ADOrganizationalUnit -Identity 'OU=Servers,OU=Corp,DC=corp,DC=local'
+Expected Result: Access is denied
+Actual Result: Access is denied
+Status: PASS

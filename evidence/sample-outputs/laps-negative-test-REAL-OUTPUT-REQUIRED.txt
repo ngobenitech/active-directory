@@ -1,0 +1,8 @@
+PASTE REAL ACCESS DENIED OUTPUT HERE.
+
+Required negative test:
+Run as a user NOT in GG-IT-LAPS-Readers or GG-IT-Server-Admins:
+Get-LapsADPassword -Identity PC01 -AsPlainText
+
+Expected result:
+Access denied / insufficient rights. This proves delegation is restricted.

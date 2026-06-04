@@ -1,0 +1,8 @@
+*.log
+*.evtx
+*.zip
+.DS_Store
+Thumbs.db
+reports/*.html
+logs/*.csv
+logs/*.txt

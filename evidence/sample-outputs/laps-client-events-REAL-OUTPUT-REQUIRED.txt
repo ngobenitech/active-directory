@@ -1,0 +1,14 @@
+PASTE REAL OUTPUT HERE.
+
+Required command on client or via remote collection:
+Get-WinEvent -LogName 'Microsoft-Windows-LAPS/Operational' -MaxEvents 5 | Format-List
+
+Must include one or more of:
+- Event ID 10003 - LAPS policy processing started
+- Event ID 10018 - Password successfully updated in AD
+- Event ID 10021 - Post-authentication password reset action completed
+
+Employer acceptance standard:
+- Actual TimeCreated
+- Actual machine name in event context where available
+- No placeholders

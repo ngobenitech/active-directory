@@ -1,0 +1,6 @@
+FirstName,LastName,SamAccountName,Department,Title,OU,Email,InitialPassword
+Thabo,Mokoena,tmokoena,IT,Helpdesk Technician,OU=IT,thabo.mokoena@corp.local,P@ssw0rd!2026
+Ayesha,Naidoo,anaidoo,Finance,Finance Analyst,OU=Finance,ayesha.naidoo@corp.local,P@ssw0rd!2026
+Lerato,Dlamini,ldlamini,HR,HR Officer,OU=HR,lerato.dlamini@corp.local,P@ssw0rd!2026
+Sipho,Khumalo,skhumalo,Operations,Operations Coordinator,OU=Operations,sipho.khumalo@corp.local,P@ssw0rd!2026
+Nandi,Jacobs,njacobs,IT,Systems Administrator,OU=IT,nandi.jacobs@corp.local,P@ssw0rd!2026

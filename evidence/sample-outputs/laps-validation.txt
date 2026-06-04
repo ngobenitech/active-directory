@@ -1,0 +1,12 @@
+Sample evidence template - replace with real lab output.
+
+Command:
+Get-LapsADPassword -Identity 'PC01' -AsPlainText
+
+Expected proof:
+ComputerName          : PC01
+DistinguishedName     : CN=PC01,OU=Workstations,OU=Corp,DC=corp,DC=local
+Account               : Administrator
+PasswordUpdateTime    : 2026-06-03 09:30:00
+ExpirationTimestamp   : 2026-07-03 09:30:00
+Result                : PASS - authorized reader retrieved password

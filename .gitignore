@@ -1,0 +1,29 @@
+﻿# Credentials and secrets
+*.key
+*.pem
+*.pfx
+*.cer
+*.cred
+*password*
+*secret*
+
+# Virtual machines
+*.vdi
+*.vhd
+*.vhdx
+*.vmdk
+*.ova
+*.ovf
+*.iso
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# PowerShell temporary files
+*.tmp
+*.bak
+
+# Logs that may contain sensitive data
+*.etl
+*.evtx

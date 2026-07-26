@@ -65,6 +65,9 @@ flowchart LR
 
 ## Organisational Unit Structure
 
+## Organisational Unit Structure
+
+```text
 corp.local
 |-- Corp-Users
 |   |-- IT
@@ -72,6 +75,7 @@ corp.local
 |   `-- Finance
 `-- Workstations
     `-- PC01
+```
 
 ## Group Policy Objects
 
